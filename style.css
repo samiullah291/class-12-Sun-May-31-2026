@@ -1,0 +1,27 @@
+@font-face {
+  font-family: "smmit";
+  src: url("./assats/font/Lobster_Two/LobsterTwo-BoldItalic.ttf");
+}
+
+
+h1{
+    color: red;
+    font-family: "smmit";
+    text-shadow: 1px 1px 4px #0f0785;
+}
+/* h2{
+    color: rgb(8, 230, 8); */
+    /* text-align: center; */
+    /* opacity: 0.5; */
+    /* text-transform: uppercase;
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;   
+} */
+
+p{
+  margin-left: 100px;
+  margin-right: 100px;
+  text-align: justify;
+}
